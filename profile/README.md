@@ -10,14 +10,14 @@
 
 **第一次连接 Q1？** 从第 02 期开始。登录成功后回到第 01 期，把欢迎语改成自己写的一句话，轻点机器人头部听它说出来。
 
-**手边没有机器人？** 打开[关节数据实验室](https://metaihub.github.io/Qyro-Developer-Academy/#lab)，或[下载完整课堂](https://github.com/MetAIHub/Qyro-Developer-Academy/archive/refs/heads/main.zip)，解压后用浏览器打开 `docs/index.html`。在第 04 期切换右肘和右肩，看看挥手时哪个关节变化更大。
+**手边没有机器人？** 打开[右肘反馈实验](https://metaihub.github.io/Qyro-Developer-Academy/#elbow)，或[下载完整课堂](https://github.com/MetAIHub/Qyro-Developer-Academy/archive/refs/heads/main.zip)，解压后用浏览器打开 `docs/index.html`。切换挥手和双手比心，对照两次动作的右肘读数。
 
 | 课程 | 跟练目标 |
 | --- | --- |
 | [EP01 · Hello World](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP01) | 让 Q1 响应头部单击并播报问候 |
 | [EP02 · 第一次连接](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP02) | 确认机器人地址，通过 SSH 登录并检查网卡 |
 | [EP03 · 探索可用接口](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP03) | 按关键词查找 ROS 2 话题和服务，监听触摸事件 |
-| [EP04 · 机身感知与运动控制](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP04) | 用两段真机记录分析挥手时的关节变化 |
+| [EP04 · 机器人如何感知和控制自己的身体？](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP04) | 用 SDK 发出动作请求，对照挥手和双手比心的右肘反馈 |
 
 [浏览全部源码](https://github.com/MetAIHub/Qyro-Developer-Academy) · [提交跟练问题](https://github.com/MetAIHub/Qyro-Developer-Academy/issues/new/choose)
 
