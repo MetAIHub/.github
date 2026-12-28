@@ -17,7 +17,7 @@
 | [EP01 · Hello World](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP01) | 让 Q1 响应头部单击并播报问候 |
 | [EP02 · 第一次连接](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP02) | 确认机器人地址，通过 SSH 登录并检查网卡 |
 | [EP03 · 探索可用接口](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP03) | 按关键词查找 ROS 2 话题和服务，监听触摸事件 |
-| [EP04 · 机器人如何感知和控制自己的身体？](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP04) | 用 SDK 发出动作请求，对照挥手和双手比心的右肘反馈 |
+| [EP04 · 机器人如何感知和控制自己的身体？](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP04) | 用 SDK 让 Q1 挥手、双手比心，查看右肘反馈。 [看视频](https://www.bilibili.com/video/BV1xZUSzxEGa/) · [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) |
 
 [浏览全部源码](https://github.com/MetAIHub/Qyro-Developer-Academy) · [提交跟练问题](https://github.com/MetAIHub/Qyro-Developer-Academy/issues/new/choose)
 
