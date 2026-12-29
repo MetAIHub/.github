@@ -20,7 +20,7 @@
 | [EP02 · 第一次连接](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP02) | 确认机器人地址，通过 SSH 登录并检查网卡 |
 | [EP03 · 探索可用接口](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP03) | 按关键词查找 ROS 2 话题和服务，监听触摸事件 |
 | [EP04 · 机器人如何感知和控制自己的身体？](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP04) | 用 SDK 让 Q1 挥手、双手比心，查看右肘反馈。 [看视频](https://www.bilibili.com/video/BV1xZUSzxEGa/) · [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) |
-| [EP05 · T1 Pro 开发入门与核心能力解析](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP05) | 读懂胸背触摸，取回左眼照片和拍摄记录。 [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep05) · [下载 ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP05.zip) |
+| [EP05 · T1 Pro 开发入门与核心能力解析](https://github.com/MetAIHub/Qyro-Developer-Academy/tree/main/EP05) | 读懂胸背触摸，取回左眼照片和拍摄记录。 [看视频](https://www.bilibili.com/video/BV1EZ2KzDEjJ/) · [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep05) · [下载 ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP05.zip) |
 
 [浏览全部源码](https://github.com/MetAIHub/Qyro-Developer-Academy) · [提交跟练问题](https://github.com/MetAIHub/Qyro-Developer-Academy/issues/new/choose)
 
